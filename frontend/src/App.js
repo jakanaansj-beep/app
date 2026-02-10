@@ -50,7 +50,9 @@ const App = () => {
 };
 
 const Navigation = ({ scrollToSection }) => {
-  const [isScrolled, setIsScrolled] = useEffect(() => {
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 100);
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
