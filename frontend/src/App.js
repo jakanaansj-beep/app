@@ -1,8 +1,8 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import '@/App.css';
 import Lenis from '@studio-freight/lenis';
 import { motion, useScroll, useTransform, useInView } from 'framer-motion';
-import { Phone, MapPin, Mail, Facebook, Instagram, Clock, ChefHat } from 'lucide-react';
+import { Phone, MapPin, Facebook, Instagram, Clock, ChefHat } from 'lucide-react';
 
 const App = () => {
   const lenisRef = useRef();
